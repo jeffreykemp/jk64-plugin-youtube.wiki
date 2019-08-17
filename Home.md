@@ -10,7 +10,7 @@ Welcome to the jk64-plugin-youtube wiki!
 
   Show the full-screen button in the player.
 
-* **Show related videos from other channels
+* **Show related videos from other channels**
 
   Offer "related" videos from other channels after video ends. (If unticked, related videos from the same channel may be offered)
 
